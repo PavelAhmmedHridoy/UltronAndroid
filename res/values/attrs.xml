@@ -1,0 +1,34 @@
+<resources>
+    <declare-styleable name="IconView">
+        <attr name="iconType" format="enum">
+            <enum name="back" value="0" />
+            <enum name="settings" value="1" />
+            <enum name="plus" value="2" />
+            <enum name="send" value="3" />
+            <enum name="stop" value="4" />
+            <enum name="trash" value="5" />
+            <enum name="copy" value="6" />
+            <enum name="chevron" value="7" />
+            <enum name="check" value="8" />
+            <enum name="eye" value="9" />
+            <enum name="eyeOff" value="10" />
+            <enum name="close" value="11" />
+            <enum name="key" value="12" />
+            <enum name="chip" value="13" />
+            <enum name="spark" value="14" />
+            <enum name="bolt" value="15" />
+            <enum name="home" value="16" />
+            <enum name="chat" value="17" />
+            <enum name="dash" value="18" />
+            <enum name="mic" value="19" />
+            <enum name="speaker" value="20" />
+            
+            
+            
+            
+            
+        </attr>
+        <attr name="iconColor" format="color" />
+        <attr name="iconStroke" format="float" />
+    </declare-styleable>
+</resources>

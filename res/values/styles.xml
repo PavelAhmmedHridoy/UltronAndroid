@@ -1,0 +1,24 @@
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:statusBarColor">@color/c_bg0</item>
+        <item name="android:navigationBarColor">@color/c_bg0</item>
+        <item name="android:colorAccent">#8EDBCB</item>
+        <item name="android:colorControlActivated">#8EDBCB</item>
+        <item name="android:colorControlNormal">#9C9A94</item>
+        <item name="android:textColorHighlight">#448EDBCB</item>
+        <item name="android:textColorPrimary">#F4F2EE</item>
+    </style>
+    <style name="SheetAnim">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+    <style name="SheetTheme" parent="@android:style/Theme.Material.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.65</item>
+        <item name="android:windowAnimationStyle">@style/SheetAnim</item>
+    </style>
+</resources>

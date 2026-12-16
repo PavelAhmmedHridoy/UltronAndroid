@@ -1,0 +1,9 @@
+<resources>
+    <color name="c_bg0">#101114</color>
+    <color name="c_text">#F4F2EE</color>
+    <color name="c_text2">#D6D3CD</color>
+    <color name="c_muted">#9C9A94</color>
+    <color name="c_cyan">#8EDBCB</color>
+    <color name="c_surface">#1D1F24</color>
+    <color name="c_border">#343842</color>
+</resources>
