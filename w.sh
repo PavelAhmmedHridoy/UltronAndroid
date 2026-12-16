@@ -1,7 +1,0 @@
-sed -i 's|^\(\s*\)PhoneWeatherCard.attach(this, content);|&\n\1PlanCard.attach(this, content, new Runnable() { @Override public void run() { build(); } });|' src/com/ultron/app/screens/home/DashboardActivity.java
-sed -i 's|^\(\s*\)<service android:name=".MarketService" android:exported="false" />|\1<activity android:name=".PlanActivity" android:exported="false"\n\1    android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize" />\n&|' AndroidManifest.xml
-sed -i 's|^\(\s*\)if (allowAuto && MarketConfig.autoOn(c)) {|\1try { PlanWatch.tick(c, false); } catch (Throwable t) { WorkerLog.err(c, "plan watch", t); }\n&|' src/com/ultron/app/skills/market/MarketCycle.java
-echo '- `strategy/` owner capital plan (50/50, 20/35/45, 3 layers, BTC $161k hold rule, decision engine, honest ledger). Advises only; places no orders.' >> src/com/ultron/app/skills/README.md
-printf '\n## Strategy skill (2026-12-08)\nskills/strategy/: PlanEngine, PlanConfig, PlanData, PlanLedger, PlanWatch, PlanCard (Dashboard), PlanActivity. Hooks: DashboardActivity, AndroidManifest, MarketCycle. Not compiled.\n' >> CHECKPOINT.md
-grep -c PlanCard src/com/ultron/app/screens/home/DashboardActivity.java; grep -c PlanActivity AndroidManifest.xml; grep -c PlanWatch src/com/ultron/app/skills/market/MarketCycle.java
-bash build.sh
